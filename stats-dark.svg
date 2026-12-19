@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Últimos 12 meses: 2,531 contribuciones, 2,428 commits, 58 pull requests, 45 repositorios, racha actual de 0 días.">
+<rect x="1" y="1" width="1198" height="358" rx="28" fill="#15112E" stroke="#2F2860" stroke-width="2"/>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="48" y="70" font-size="24" font-weight="700" fill="#F3F0FF">Últimos 12 meses</text>
+<text x="48" y="160" font-size="46" font-weight="800" fill="#B47BFF">2,531</text>
+<text x="48" y="188" font-size="16" fill="#A49DCC">contribuciones</text>
+<text x="248" y="160" font-size="46" font-weight="800" fill="#B47BFF">2,428</text>
+<text x="248" y="188" font-size="16" fill="#A49DCC">commits</text>
+<text x="448" y="160" font-size="46" font-weight="800" fill="#3DE8EC">58</text>
+<text x="448" y="188" font-size="16" fill="#A49DCC">pull requests</text>
+<text x="48" y="272" font-size="46" font-weight="800" fill="#3DE8EC">45</text>
+<text x="48" y="300" font-size="16" fill="#A49DCC">repositorios</text>
+<text x="248" y="272" font-size="46" font-weight="800" fill="#FF6B8A">0</text>
+<text x="248" y="300" font-size="16" fill="#A49DCC">días de racha actual</text>
+<text x="448" y="272" font-size="46" font-weight="800" fill="#FFD23F">17</text>
+<text x="448" y="300" font-size="16" fill="#A49DCC">días de racha máxima</text>
+<line x1="664" y1="44" x2="664" y2="316" stroke="#2F2860" stroke-width="2"/>
+<text x="708" y="70" font-size="24" font-weight="700" fill="#F3F0FF">Lenguajes por commits</text>
+<clipPath id="bar"><rect x="708" y="104" width="444" height="16" rx="8"/></clipPath>
+<g clip-path="url(#bar)"><rect x="708.0" y="104" width="325.8" height="16" fill="#B47BFF"/><rect x="1033.8" y="104" width="51.6" height="16" fill="#3DE8EC"/><rect x="1085.4" y="104" width="20.6" height="16" fill="#FF6B8A"/><rect x="1105.9" y="104" width="16.9" height="16" fill="#FFD23F"/><rect x="1122.8" y="104" width="12.8" height="16" fill="#6E62B8"/><rect x="1135.7" y="104" width="16.3" height="16" fill="#4A4185"/></g>
+<circle cx="714" cy="162" r="6" fill="#B47BFF"/>
+<text x="730" y="168" font-size="17" fill="#F3F0FF">TypeScript</text>
+<text x="916" y="168" font-size="17" fill="#A49DCC" text-anchor="end">73.4%</text>
+<circle cx="950" cy="162" r="6" fill="#3DE8EC"/>
+<text x="966" y="168" font-size="17" fill="#F3F0FF">JavaScript</text>
+<text x="1152" y="168" font-size="17" fill="#A49DCC" text-anchor="end">11.6%</text>
+<circle cx="714" cy="208" r="6" fill="#FF6B8A"/>
+<text x="730" y="214" font-size="17" fill="#F3F0FF">HTML</text>
+<text x="916" y="214" font-size="17" fill="#A49DCC" text-anchor="end">4.6%</text>
+<circle cx="950" cy="208" r="6" fill="#FFD23F"/>
+<text x="966" y="214" font-size="17" fill="#F3F0FF">PLpgSQL</text>
+<text x="1152" y="214" font-size="17" fill="#A49DCC" text-anchor="end">3.8%</text>
+<circle cx="714" cy="254" r="6" fill="#6E62B8"/>
+<text x="730" y="260" font-size="17" fill="#F3F0FF">Rust</text>
+<text x="916" y="260" font-size="17" fill="#A49DCC" text-anchor="end">2.9%</text>
+<circle cx="950" cy="254" r="6" fill="#4A4185"/>
+<text x="966" y="260" font-size="17" fill="#F3F0FF">Otros</text>
+<text x="1152" y="260" font-size="17" fill="#A49DCC" text-anchor="end">3.7%</text>
+<text x="1152" y="332" font-size="13" fill="#A49DCC" text-anchor="end">Incluye repositorios privados · actualizado 19 dic 2026</text>
+</g>
+</svg>
