@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="316 contribuciones en los últimos 31 días">
+<defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B47BFF" stop-opacity=".35"/><stop offset="1" stop-color="#B47BFF" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="298" rx="28" fill="#15112E" stroke="#2F2860" stroke-width="2"/>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="48" y="58" font-size="24" font-weight="700" fill="#F3F0FF">Últimos 31 días</text>
+<text x="1152" y="58" font-size="16" fill="#A49DCC" text-anchor="end">316 contribuciones</text>
+<line x1="96" y1="236.0" x2="1152" y2="236.0" stroke="#2F2860" stroke-width="1.5"/>
+<text x="80" y="241.0" font-size="14" fill="#A49DCC" text-anchor="end">0</text>
+<line x1="96" y1="166.0" x2="1152" y2="166.0" stroke="#2F2860" stroke-width="1.5"/>
+<text x="80" y="171.0" font-size="14" fill="#A49DCC" text-anchor="end">60</text>
+<line x1="96" y1="96.0" x2="1152" y2="96.0" stroke="#2F2860" stroke-width="1.5"/>
+<text x="80" y="101.0" font-size="14" fill="#A49DCC" text-anchor="end">120</text>
+<path d="M96.0 110.0 L131.2 234.8 L166.4 101.8 L201.6 216.2 L236.8 196.3 L272.0 205.7 L307.2 229.0 L342.4 230.2 L377.6 236.0 L412.8 236.0 L448.0 236.0 L483.2 236.0 L518.4 236.0 L553.6 236.0 L588.8 231.3 L624.0 236.0 L659.2 236.0 L694.4 236.0 L729.6 236.0 L764.8 236.0 L800.0 236.0 L835.2 236.0 L870.4 236.0 L905.6 236.0 L940.8 236.0 L976.0 236.0 L1011.2 236.0 L1046.4 236.0 L1081.6 236.0 L1116.8 236.0 L1152.0 236.0 L1152 236 L96 236 Z" fill="url(#fill)"/>
+<path d="M96.0 110.0 L131.2 234.8 L166.4 101.8 L201.6 216.2 L236.8 196.3 L272.0 205.7 L307.2 229.0 L342.4 230.2 L377.6 236.0 L412.8 236.0 L448.0 236.0 L483.2 236.0 L518.4 236.0 L553.6 236.0 L588.8 231.3 L624.0 236.0 L659.2 236.0 L694.4 236.0 L729.6 236.0 L764.8 236.0 L800.0 236.0 L835.2 236.0 L870.4 236.0 L905.6 236.0 L940.8 236.0 L976.0 236.0 L1011.2 236.0 L1046.4 236.0 L1081.6 236.0 L1116.8 236.0 L1152.0 236.0" fill="none" stroke="#B47BFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="96.0" cy="110.0" r="4.5" fill="#3DE8EC" stroke="#15112E" stroke-width="2"/><circle cx="131.2" cy="234.8" r="4.5" fill="#3DE8EC" stroke="#15112E" stroke-width="2"/><circle cx="166.4" cy="101.8" r="4.5" fill="#3DE8EC" stroke="#15112E" stroke-width="2"/><circle cx="201.6" cy="216.2" r="4.5" fill="#3DE8EC" stroke="#15112E" stroke-width="2"/><circle cx="236.8" cy="196.3" r="4.5" fill="#3DE8EC" stroke="#15112E" stroke-width="2"/><circle cx="272.0" cy="205.7" r="4.5" fill="#3DE8EC" stroke="#15112E" stroke-width="2"/><circle cx="307.2" cy="229.0" r="4.5" fill="#3DE8EC" stroke="#15112E" stroke-width="2"/><circle cx="342.4" cy="230.2" r="4.5" fill="#3DE8EC" stroke="#15112E" stroke-width="2"/><circle cx="588.8" cy="231.3" r="4.5" fill="#3DE8EC" stroke="#15112E" stroke-width="2"/>
+<text x="96.0" y="266" font-size="14" fill="#A49DCC" text-anchor="middle">3 dic</text><text x="272.0" y="266" font-size="14" fill="#A49DCC" text-anchor="middle">8 dic</text><text x="448.0" y="266" font-size="14" fill="#A49DCC" text-anchor="middle">13 dic</text><text x="624.0" y="266" font-size="14" fill="#A49DCC" text-anchor="middle">18 dic</text><text x="800.0" y="266" font-size="14" fill="#A49DCC" text-anchor="middle">23 dic</text><text x="976.0" y="266" font-size="14" fill="#A49DCC" text-anchor="middle">28 dic</text><text x="1152.0" y="266" font-size="14" fill="#A49DCC" text-anchor="middle">2 ene</text>
+</g>
+</svg>
